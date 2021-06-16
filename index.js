@@ -26,7 +26,7 @@ mongoose.connect(process.env.MONGODB_SRV, {
 })
 
 client.once('ready', () => {
-   client.user.setActivity("i am a real guy and no one can tell you different");
+   client.user.setActivity(":)");
 });
 
 //keepAlive();
