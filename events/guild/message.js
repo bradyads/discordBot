@@ -7,5 +7,5 @@ module.exports = (Discord, client, message) => {
 
     const command = client.commands.get(cmd) || client.commands.find(a => a.aliases && a.aliases.included(cmd));
 
-    if(command) command.execute(client, message, args, Discord);
+    if(command) command.execute(client, message, cmd, args, Discord);
 }
