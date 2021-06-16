@@ -19,23 +19,11 @@ client.events = new Discord.Collection();
     require(`./handlers/${handler}`)(client, Discord);
 })
 
-/*
-const  commandFiles = fs.readdirSync('./commands/').filter(file => file.endsWith('.js'));
-for(const file of commandFiles){
-    const command = require(`./commands/${file}`);
 
-    client.commands.set(command.name, command);
-}
-
-
-
-
-
-client.once('ready', () => {         // confirms bot ready in console
-   console.log('Bot is Ready!');
+client.once('ready', () => {
    client.user.setActivity("i am a real guy and no one can tell you different");
 });
-
+/*
 client.on('guildMemberAdd', member => {
 	let muted = member.guild.roles.cache.find(r => r.name === "muted");
 	member.roles.add(muted).catch(console.error);
