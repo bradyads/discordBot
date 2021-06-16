@@ -10,7 +10,7 @@ module.exports = (Discord, client, message) => {
     try {
         command.execute(message, args, cmd, client, Discord);
     } catch (err) {
-        message.reply('There was an error trying to execute this command');
+        message.reply('Either that command doesn\'t exist or you are a dumbass. probably both though');
         console.log(err);
     }
 }
