@@ -42,20 +42,19 @@ module.exports = (Discord, client, message) => {
       ]
 
       if(command.permissions.length){
-          let invalidPerms = []
-          for(const perm of command.permissions){
-              if(!validPermissions.includes(perm)){
-                  return console.log(`Invalid Permsission ${perm}`);
-              }
-              if(!message.member.hasPermission(perm)){
-                  invalidPerms.push(perm);
-              }
+        let invalidPerms = []
+        for(const perm of command.permissions){
+          if(!validPermissions.includes(perm)){
+            return console.log(`Invalid Permissions ${perm}`);
           }
-          if (invalidPerms.length){
-              return message.channel.send(`Missing permissions \` ${invalidPerms}\` `);
+          if(!message.member.hasPermission(perm)){
+            invalidPerms.push(perm);
           }
+        }
+        if (invalidPerms.length){
+          return message.channel.send(`Missing Permissions: \`${invalidPerms}\``);
+        }
       }
-
 
     try {
         command.execute(message, args, cmd, client, Discord);
