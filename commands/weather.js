@@ -20,7 +20,7 @@ module.exports = {
 
         const weatherinfo = new Discord.MessageEmbed()
         .setDescription(`**${current.skytext}**`)
-        .setAuthor(`Weather forecast for ${current.observationpoint}`)
+        .setAuthor(`Weather in ${current.observationpoint}`)
         .setThumbnail(current.imageUrl)
         .setColor(0x111111)
         .addField('Timezone', `UTC${location.timezone}`, true)
