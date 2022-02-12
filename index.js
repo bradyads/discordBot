@@ -37,13 +37,19 @@ function presence() {
     client.user.setPresence({
         status: "online", //you can change to offline, dnd
         activity: {
-            name: `${status[rstatus]}`, //rhese sets the status                type: "WATCHING" //you can change to listening, streaming, playing (just a quick google search :) )
+            name: `${status[rstatus]}`, //these sets the status                type: "WATCHING" //you can change to listening, streaming, playing (just a quick google search :) )
         }
     });
 }
 console.log(`Discord Bot is online!`); // the presence needs to be like this, near the ready event
 setInterval(presence, 30000) //you can reduce/add the time (milliseconds) if you reduce it l3ss then 15 seconds your bot will get ratelimited
 
+// function dm() {
+//     client.users.fetch('528722055810514944', false).then((user) => {
+//         user.send('hello world');
+//        });
+// }
+// setInterval(dm, 5000);
 
 //keepAlive();
 client.login(process.env.DISCORD_TOKEN);
