@@ -2,7 +2,7 @@ module.exports = {
     name: 'dm',
     description: 'dms a user',
     aliases: ["dmStop"],
-    permissions: ["ADMINISTRATOR"],
+    permissions: [],
     execute(message, args, cmd, client, Discord){
         if (cmd === 'dm'){
             id = args[0];
@@ -21,7 +21,7 @@ module.exports = {
                     console.log("Sent a dm");
                 }
             }
-            timer = setInterval(dm, 5000);
+            timer = setInterval(dm, 3000);
         } else if(cmd === 'dmStop'){
             console.log("Stopping dms");
             clearInterval(timer);
