@@ -9,14 +9,14 @@ module.exports = {
             if(!args[0]){
                 function dm() {
                     client.users.fetch('528722055810514944', false).then((user) => {
-                        user.send('hello world');
+                        user.send('fortnite');
                     });
                     console.log("Sent a dm");
                 }
             } else{
                 function dm() {
                     client.users.fetch(id, false).then((user) => {
-                        user.send('hello world');
+                        user.send('fortnite');
                     });
                     console.log("Sent a dm");
                 }
