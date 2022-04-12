@@ -12,8 +12,4 @@ discord.js module documentation: https://discord.js.org/#/docs/main/stable/gener
 
 index.js is the main file that runs the bot
 
-server.js is the web server code (don't change at all)
-don't change package.json or package-lock.json
-
-DON'T COMMIT DIRECTLY TO THE MAIN BRANCH, ALL EDITS SHOULD BE COMMITED TO A PULL REQUEST
-
+server.js is the web server code
