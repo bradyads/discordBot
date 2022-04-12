@@ -41,6 +41,9 @@ module.exports = (Discord, client, message) => {
         "MANAGE_EMOJIS",
       ]
 
+
+      try{
+
       if(command.permissions.length){
         let invalidPerms = []
         for(const perm of command.permissions){
@@ -62,4 +65,9 @@ module.exports = (Discord, client, message) => {
       console.log(err);  
       message.reply('Either that command doesn\'t exist or you are a dumbass. probably both though');
     }
+	} catch {
+
+	    console.log("error")
+	}
+      
 }
